@@ -1,6 +1,6 @@
 # Meetchi. - Base de donnée 
 
-_Base de donnée postgreSQL_
+_Base de donnée postgreSQL pour [Meetchi.](https://github.com/HeimerichHans/Meetchi/wiki)_
 
 ## Table des matières
 
