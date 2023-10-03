@@ -4,7 +4,7 @@ _Base de donnée postgreSQL_
 
 ## Table des matières
 
-* [Meetchi. Base de donnée](#Meetchi. Base de donnée)
+* [Meetchi. Base de donnée](#Meetchi.-Base-de-donnée)
   * [Pourquoi une base de donnée](#pourquoi-une-base-de-donnée)
   * [Architecture](#architecture-de-la-base-de-donnée)
 
