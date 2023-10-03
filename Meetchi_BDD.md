@@ -2,7 +2,7 @@
 
 ## Table des matières
 
-* [Meetchi. - Base de donnée](#Meetchi)
+* [Meetchi. - Base de donnée](#Meetchi.---Base-de-donnée)
   * [Architecture](#architecture)
 
 ## Architecture de la base de donnée
