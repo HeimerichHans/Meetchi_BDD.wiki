@@ -1,10 +1,10 @@
-# Meetchi. Base de donnée  
+# Base de donnée Meetchi.   
 
 _Base de donnée postgreSQL_
 
 ## Table des matières
 
-* [Meetchi. Base de donnée](#Meetchi.-Base-de-donnée)
+* [Meetchi. - Base de donnée](#Base-de-donnée-Meetchi.)
   * [Pourquoi une base de donnée](#pourquoi-une-base-de-donnée)
   * [Architecture](#architecture-de-la-base-de-donnée)
 
