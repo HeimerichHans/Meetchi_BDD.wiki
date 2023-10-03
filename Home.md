@@ -1,4 +1,4 @@
-# Base de donnée Meetchi.   
+# Meetchi. - Base de donnée 
 
 _Base de donnée postgreSQL_
 
